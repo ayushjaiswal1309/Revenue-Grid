@@ -1,0 +1,4 @@
+.env
+venv/
+telco_churn.csv
+__pycache__/
